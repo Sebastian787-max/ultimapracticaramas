@@ -1,0 +1,305 @@
+/* Base reset and typography */
+body {
+ font-family: Arial, sans-serif;
+  background: #04c9ff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.site {
+  max-width: 980px;
+  width: 100%; /* Agregar */
+  margin: 20px auto;
+}
+/* Header */
+header {
+  background-color: aqua;
+  width: 96%;
+  padding: 16px 24px;
+  margin-bottom: 24px; /* Espacio para que el nav no se pegue al área azul */
+}
+
+/* Logo + Título alineados */
+.header {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  background: rgba(30, 0, 255, 0.98);
+}
+.logo {
+  text-align: center;
+  padding: 10px;
+}
+.logo img {
+  max-width: 100%;
+  height: 60px;
+}
+
+.site-title {
+  display: flex;   /* Usa flexbox para Sirve para centrar vertical y horizontalmente el título dentro del área */
+  justify-content: center;
+  align-items: center;
+}
+.site-title h1 {
+  font-size: 20px;
+  color: #fff;
+}
+
+.titulo {
+  font-size: 2rem;
+  margin: 0;
+  color: black;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.titulo-marcas {
+  font-size: 1rem;
+  margin: 0;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* Navegación debajo del título y separada del fondo azul */
+/* Navegación */
+.navline {
+  background: #f3f3f3;
+  padding: 8px;
+  text-align: center;
+  margin-top: -50px; /* Ajusta este valor según sea necesario */
+}
+.navline ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.navline a {
+  text-decoration: none;
+  color: black;
+}
+.navline a:hover {
+  color: rgb(0, 17, 255);
+}
+
+/* Parte dek Hero con imagenes */
+.hero {
+   display: grid;
+  grid-template-columns: 25% 75%;
+  background: #c7d2db;
+  padding: 15px;
+  gap: 15px;
+}
+.aside.marcas {
+  background: #133bec;
+  padding: 15px;
+  border: 2px solid #444;
+}
+.promo {
+  background: #133bec;
+  padding: 15px;
+  border: 1px solid #444;
+}
+.promo-text {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.btn {
+  display: block;
+  background: rgb(2, 18, 249);
+  color: white;
+  padding: 8px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+/* Marcas destacadas */
+/* AQUI EMPIESA LAS IMAGENES A VER SE MEJOR  */
+.logo-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 100%;   /* en lugar de 160px */
+  max-width: 160px; /* opcional, límite */
+  height: auto;  /* que no fuerce altura fija */
+  aspect-ratio: 4/3; /* mantiene proporción */         
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo-card img {
+  max-width: 130%;
+  max-height: 130%;
+  object-fit: contain;
+}
+
+.featured-logos {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  align-items: center;
+}
+
+.feactured.fecatured-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.profesores {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  gap: 10px;
+  padding: 10px;
+}
+.prof-left {
+  border: 1px solid black;
+  padding: 10px;
+}
+.prof-label {
+  font-weight: bold;
+  text-align: center;
+}
+.prof-photo {
+  height: 200px;
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.prof-photo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.prof-right {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.prof-item {
+  border: 1px solid #aaa;
+  background: #e6f3e7;
+  padding: 10px;
+  text-align: center;
+}
+.prof-box {
+  margin-top: 8px;
+}
+
+/* aqui se enpieza a ver los videos mas organizados*/
+.videos-title {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+.card .thumb {
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #dfeff7;
+  overflow: hidden;
+}
+.card .thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.card-body {
+  padding: 10px;
+}
+.card-body h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.card-body p {
+  font-size: 12px;
+  color: #444;
+}
+.card-accent{
+ max-width: 20%;
+ max-height: 30%; 
+}
+ /* footer */
+ .footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+  background: #57575a;
+  color: white;
+}
+
+.footer h4 {
+  margin-bottom: 8px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+
+/* Responsive */
+@media (max-width: 800px) {
+  .logo-card {
+    max-width: 100%;
+  }
+  .navline ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .header {
+    grid-template-columns: 1fr; /* Logo arriba y título abajo */
+    text-align: center;
+  }
+  
+
+  @media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr; /* una sola columna */
+  }
+
+  .marcas {
+    text-align: center; /* centra el texto y botón */
+  }
+  @media (max-width: 450px) {
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .footer h4 {
+    font-size: 14px;
+  }
+
+  .footer ul li {
+    font-size: 12px;
+  }
+}
+}
+}
